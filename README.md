@@ -1,6 +1,6 @@
 # XIMEA xiQ Module A
 
-A reinforced front adapter for the XIMEA xiQ that holds C mount lenses by a tight friction fit rather than a threaded connection.
+A reinforced front adapter for the Ximea MQ013MG-E2 xiQ USB 3.0 SuperSpeed that holds C mount lenses by a tight friction fit rather than a threaded connection.
 
 ## Part A
 
