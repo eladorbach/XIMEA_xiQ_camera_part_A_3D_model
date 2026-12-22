@@ -22,6 +22,8 @@ The friction fit is firm enough to hold my 116 g Edmund Optics 54857 double Gaus
 
 Same adapter with an integrated two finger mount for an M5 screw.
 
+<img src="images/GoPro%20mount%20installed.webp" alt="GoPro mount installed" width="700">
+
 [STEP](Part%20A%20with%20GoPro%20mount/Part%20A%20with%20GoPro%20mount.step) / [STL](Part%20A%20with%20GoPro%20mount/Part%20A%20with%20GoPro%20mount.stl)
 
 ## Printing
